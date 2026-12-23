@@ -66,9 +66,9 @@ for bar in bars2:
     y = bar.get_height()
     axes[1].text(bar.get_x() + bar.get_width() / 2, y + 40, f"{int(y)} dk", ha="center", va="bottom", fontsize=9, fontweight="bold")
 
-fig.suptitle("Yorglass Üretim İzleme: Temperleme Hattı Öncelikli Kayıp Analizi", fontsize=13, fontweight="bold", y=1.02)
+fig.suptitle("Cam Üretim Hatları: Fire ve Duruş Analizi (Simülasyon)", fontsize=13, fontweight="bold", y=1.02)
 plt.tight_layout()
-plt.savefig("yorglass_yonetici_grafigi.png", dpi=300, bbox_inches="tight")
+plt.savefig("yonetici_grafigi.png", dpi=300, bbox_inches="tight")
 plt.close()
 
 en_riskli = ozet.iloc[0]
